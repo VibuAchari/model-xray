@@ -1,0 +1,41 @@
+# Core numerical stack
+numpy==1.24.3
+scipy==1.15.3
+pandas==2.3.3
+
+# ML / embeddings
+torch==2.1.2+cpu
+torchvision==0.16.2+cpu
+torchaudio==2.1.2+cpu
+
+# Sentence embeddings (pinned for cached_download compatibility)
+sentence-transformers==2.2.2
+transformers==4.35.2
+tokenizers==0.15.2
+huggingface-hub==0.16.4
+
+# Dataset handling (GoEmotions)
+datasets==2.14.6
+pyarrow==12.0.1
+fsspec==2023.10.0
+multiprocess==0.70.15
+dill==0.3.7
+
+# Dimensionality reduction
+umap-learn==0.5.5
+
+# Utilities
+scikit-learn==1.7.2
+tqdm==4.67.1
+requests==2.32.5
+pyyaml==6.0.3
+regex==2026.1.15
+joblib==1.5.3
+click==8.3.1
+colorama==0.4.6
+
+#For Windows + CPU-only, Torch must be installed with
+'''
+pip install torch==2.1.2+cpu torchvision==0.16.2+cpu torchaudio==2.1.2+cpu `
+  --index-url https://download.pytorch.org/whl/cpu
+'''
